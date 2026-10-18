@@ -1,0 +1,36 @@
+# site.example.toml — the non-secret part of one site's configuration.
+#
+# Copy this file to `site.toml` at the site and fill it in. `site.toml` is never
+# committed: secrets, device keys and password material are installed on the site and
+# have no place in a repository (BLUEPRINT.md sections 12 and 14).
+#
+# The values below are obviously fake, and so is the site id.
+#
+# Keys are `snake_case` (BLUEPRINT.md section 4). The JSON form is validated against
+# `api/json-schema/site-config.schema.json`, so the names map like this:
+#
+#   site_id   -> siteId
+#   api_origin -> apiOrigin
+#
+# That is the only place the two spellings meet: TOML on the left, JSON on the right.
+
+# UUIDv7 of the site. Generate one per site, never reuse it, and never derive it from
+# a person, a place name or a device.
+site_id = "01930000-0000-7000-8000-000000000000"
+
+name = "Example site (synthetic)"
+
+# One of the profile files in `profiles/`.
+profile = "minimal"
+
+# BCP 47 default language for the site.
+locale = "en"
+
+# The runtime host of the central tier, when the site has one. Leave the key out when
+# it has none — an offline site is a supported site, not a broken one.
+#
+# It is a host and never an identifier: canonical URLs, NamingSystem URIs, JSON Schema
+# `$id`s and problem-type URIs stay on `https://zarishhealth.github.io/...` until
+# decision D-09 says otherwise. Do not invent a hostname.
+#
+# api_origin = "http://localhost:8080"

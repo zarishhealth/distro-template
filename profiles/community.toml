@@ -1,0 +1,24 @@
+# profiles/community.toml
+#
+# A community health worker's device: the household visit, the immunization round and
+# the referral in. No dispensary and no laboratory, because the worker carries neither.
+
+id = "community"
+title = "Community health worker"
+description = "Household visits, community health, immunization rounds and referral in. A phone or a tablet, not a desk."
+
+modules = [
+  "patient-registration",
+  "patient-chart",
+  "clinical-forms",
+  "immunization",
+  "community-health",
+  "referrals",
+  "sync-review",
+]
+
+roles = ["admin", "chw", "data-clerk"]
+
+locales = ["en", "bn", "my"]
+
+central_tier = true

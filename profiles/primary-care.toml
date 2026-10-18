@@ -1,0 +1,26 @@
+# profiles/primary-care.toml
+#
+# A primary-care centre: registration, the daily clinic, the dispensary and the
+# referral out. No laboratory bench of its own.
+
+id = "primary-care"
+title = "Primary care centre"
+description = "Registration, the daily clinic, the dispensary, immunization and referral out."
+
+modules = [
+  "patient-registration",
+  "patient-chart",
+  "queue-and-triage",
+  "clinical-forms",
+  "pharmacy",
+  "immunization",
+  "referrals",
+  "reporting",
+  "sync-review",
+]
+
+roles = ["admin", "clinician", "nurse", "pharmacist", "data-clerk"]
+
+locales = ["en", "bn"]
+
+central_tier = true

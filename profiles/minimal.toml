@@ -1,0 +1,22 @@
+# profiles/minimal.toml
+#
+# One laptop, no uplink, no central tier: the smallest deployment that is still
+# useful. This is the profile a field registrar or a lone clinic starts from.
+
+id = "minimal"
+title = "Minimal offline site"
+description = "One device, the clinic and the register, and nothing that needs a network."
+
+modules = [
+  "patient-registration",
+  "patient-chart",
+  "clinical-forms",
+  "sync-review",
+]
+
+roles = ["admin", "clinician", "nurse"]
+
+locales = ["en"]
+
+# A site runs with its uplink cut; this one is expected never to have one.
+central_tier = false

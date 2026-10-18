@@ -1,0 +1,28 @@
+# profiles/hospital.toml
+#
+# A district hospital: everything a primary-care centre has, plus the laboratory
+# bench and the administration console.
+
+id = "hospital"
+title = "District hospital"
+description = "Wards, the laboratory bench, the dispensary and hospital administration."
+
+modules = [
+  "patient-registration",
+  "patient-chart",
+  "queue-and-triage",
+  "clinical-forms",
+  "laboratory",
+  "pharmacy",
+  "immunization",
+  "referrals",
+  "reporting",
+  "admin-console",
+  "sync-review",
+]
+
+roles = ["admin", "clinician", "nurse", "pharmacist", "lab-technician", "data-clerk", "auditor"]
+
+locales = ["en", "bn"]
+
+central_tier = true

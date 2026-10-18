@@ -1,0 +1,32 @@
+# profiles/demo.toml
+#
+# A demonstration site: every module, every role, and data from the synthetic
+# generator in the `builder` repository.
+#
+# A demo site holds **synthetic data only**. It must never be given a real site id, a
+# real name or a real record — "it is only the demo machine" is how real data leaks.
+
+id = "demo"
+title = "Demonstration site"
+description = "Every module, filled from the synthetic generator in `builder`. Never real data."
+
+modules = [
+  "patient-registration",
+  "patient-chart",
+  "queue-and-triage",
+  "clinical-forms",
+  "laboratory",
+  "pharmacy",
+  "immunization",
+  "community-health",
+  "referrals",
+  "reporting",
+  "admin-console",
+  "sync-review",
+]
+
+roles = ["admin", "clinician", "nurse", "pharmacist", "lab-technician", "data-clerk", "chw", "auditor"]
+
+locales = ["en", "bn", "my"]
+
+central_tier = false

@@ -1,0 +1,29 @@
+# profiles/refugee-camp.toml
+#
+# A camp health post: the clinic, the dispensary, outreach by the community health
+# workers, and referral out of the camp.
+
+id = "refugee-camp"
+title = "Refugee camp health post"
+description = "The camp clinic, the dispensary, community health workers and referral out of the camp."
+
+modules = [
+  "patient-registration",
+  "patient-chart",
+  "queue-and-triage",
+  "clinical-forms",
+  "pharmacy",
+  "immunization",
+  "community-health",
+  "referrals",
+  "reporting",
+  "sync-review",
+]
+
+roles = ["admin", "clinician", "nurse", "pharmacist", "data-clerk", "chw", "auditor"]
+
+# Myanmar is offered because the camp population speaks it, alongside the two
+# national languages.
+locales = ["en", "bn", "my"]
+
+central_tier = true

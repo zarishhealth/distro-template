@@ -1,0 +1,8 @@
+# A site's own configuration and secrets are never committed.
+site.toml
+*.pem
+*.key
+*.log
+.env
+.env.*
+.DS_Store

@@ -1,0 +1,38 @@
+# profiles/national-his.toml
+#
+# The national health information system tier: every module, every role, and a
+# central tier to report into.
+#
+# A profile holds no secret, no site id and no personal data. It says which parts of
+# the application a site of this kind turns on.
+
+id = "national-his"
+title = "National health information system"
+description = "A national deployment: the full application, reporting into the central tier."
+
+# Directories under `app/ui/src/modules/` that the site UI enables.
+modules = [
+  "patient-registration",
+  "patient-chart",
+  "queue-and-triage",
+  "clinical-forms",
+  "laboratory",
+  "pharmacy",
+  "immunization",
+  "community-health",
+  "referrals",
+  "reporting",
+  "admin-console",
+  "sync-review",
+]
+
+# Role IDs from BLUEPRINT.md section 12. The role-to-scope mapping itself lives in
+# `content/roles/role-scopes.yaml` (task C-05), not here.
+roles = ["admin", "clinician", "nurse", "pharmacist", "lab-technician", "data-clerk", "chw", "auditor"]
+
+# BCP 47 tags the site offers.
+locales = ["en", "bn"]
+
+# Whether the site has a central tier to sync and report to. A site works with its
+# uplink cut either way; this only decides what the sync screen expects.
+central_tier = true
